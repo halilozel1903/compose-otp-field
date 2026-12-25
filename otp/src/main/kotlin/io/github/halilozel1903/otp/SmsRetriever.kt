@@ -47,7 +47,7 @@ public class SmsRetrieverState internal constructor(
  * This is optional. It works when the app depends on Google Play services' SMS API itself:
  *
  * ```
- * implementation("com.google.android.gms:play-services-auth-api-phone:18.1.0")
+ * implementation("com.google.android.gms:play-services-auth-api-phone:18.3.1")
  * ```
  *
  * Without that dependency, or on devices without Google Play services, it does nothing and
